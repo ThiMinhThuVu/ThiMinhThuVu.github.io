@@ -919,3 +919,22 @@ footer {
 .main-content [id] {
   scroll-margin-top: 84px;
 }
+
+.profile-cv { margin: -.6rem 0 1.5rem; }
+.cv-button {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  padding: .55rem .95rem;
+  border: 1px solid var(--accent);
+  border-radius: 5px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  font-size: .9rem;
+  text-decoration: none;
+}
+.cv-button:hover, .cv-button:focus-visible {
+  background: var(--accent-dark);
+  color: #fff;
+}
