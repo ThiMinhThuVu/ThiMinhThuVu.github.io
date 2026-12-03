@@ -920,21 +920,34 @@ footer {
   scroll-margin-top: 84px;
 }
 
-.profile-cv { margin: -.6rem 0 1.5rem; }
+.profile-cv {
+  margin: 0 0 1.5rem;
+  padding: 1.15rem 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
 .cv-button {
-  display: inline-flex;
+  display: flex;
+  width: 100%;
   align-items: center;
-  gap: .65rem;
-  padding: .55rem .95rem;
-  border: 1px solid var(--accent);
+  justify-content: center;
+  gap: .75rem;
+  padding: .75rem 1.25rem;
+  border: 1px solid #171717;
   border-radius: 5px;
-  background: var(--accent);
+  background: #171717;
   color: #fff;
   font: inherit;
-  font-size: .9rem;
+  font-size: .92rem;
+  font-weight: 500;
   text-decoration: none;
 }
 .cv-button:hover, .cv-button:focus-visible {
-  background: var(--accent-dark);
+  background: #333;
+  border-color: #333;
   color: #fff;
+}
+.cv-button:focus-visible {
+  outline: 2px solid #171717;
+  outline-offset: 3px;
 }

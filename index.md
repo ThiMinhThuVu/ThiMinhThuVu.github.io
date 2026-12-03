@@ -85,4 +85,5 @@ GPA: **3.8/4.0**, top 8% of cohort.
 - [2026] **NUS Young Fellowship Programme.** Selected for a funded one-month fellowship programme in AI at the National University of Singapore.
 - [2023–2026] **Vingroup Talent Scholarship.** Awarded to three outstanding students at UET for excellence in academic performance and research achievements.
 - [2023–2026] **UET Annual Scholarship for Outstanding Students.** Awarded to the top 8% of students with the highest GPA.
+- [2026] **Vietcombank Scholarship.** Awarded to talented technology students.
 - [2023] **Dong Hanh Scholarship.** Awarded to students demonstrating strong academic performance, determination, and perseverance.
