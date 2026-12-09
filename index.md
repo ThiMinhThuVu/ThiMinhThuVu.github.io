@@ -48,7 +48,7 @@ GPA: **3.8/4.0**, top 8% of cohort.
 - [2026.06 - Present] **Research Associate — [PASSIO Lab](https://www.passiolab.com/), North Carolina A&T State University, USA**<br>
   ◦ Advised by Dr. [Phat K. Huynh](https://scholar.google.com/citations?user=Wo5c6BEAAAAJ&hl=vi).<br>
   ◦ Deep learning and temporal modeling for phase recognition in cardiac surgery videos.
-- [2023.09 - 2026.06] **Research Assistant — Data Science and Knowledge Technology Laboratory**<br>
+- [2023.09 - 2026.06] **Research Assistant — [Data Science and Knowledge Technology Laboratory](https://www.fit.uet.vnu.edu.vn/en/knowledge-technology-and-data-science-laboratory/)**<br>
   ◦ Advised by Dr. [Hoang-Quynh Le](https://scholar.google.com/citations?user=LBYOZ00AAAAJ&hl=vi).<br>
   ◦ Heterogeneous graphs for citation-aware summarization and retrieval-augmented pipelines for multi-hop biomedical question answering.
 
