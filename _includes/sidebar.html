@@ -36,31 +36,10 @@
 
   <div class="profile-info">
 
-    {% if p.location != "" %}
-    <div class="profile-info-item">
-      {% include profile-icon.html name="location" %}
-      <span>{{ p.location }}</span>
-    </div>
-    {% endif %}
-
-    {% if p.affiliation_short != "" %}
-    <div class="profile-info-item">
-      {% include profile-icon.html name="institution" %}
-      <span>{{ p.affiliation_short }}</span>
-    </div>
-    {% endif %}
-
     {% if p.email != "" %}
     <div class="profile-info-item">
       {% include profile-icon.html name="email" %}
       <a href="mailto:{{ p.email }}">Email</a>
-    </div>
-    {% endif %}
-
-    {% if p.github != "" %}
-    <div class="profile-info-item">
-      {% include profile-icon.html name="github" %}
-      <a href="{{ p.github }}" target="_blank" rel="noopener">GitHub</a>
     </div>
     {% endif %}
 
@@ -84,6 +63,13 @@
     <div class="profile-info-item">
       {% include profile-icon.html name="orcid" %}
       <a href="{{ p.orcid }}" target="_blank" rel="noopener">ORCID</a>
+    </div>
+    {% endif %}
+
+    {% if p.github != "" %}
+    <div class="profile-info-item">
+      {% include profile-icon.html name="github" %}
+      <a href="{{ p.github }}" target="_blank" rel="noopener">GitHub</a>
     </div>
     {% endif %}
 
