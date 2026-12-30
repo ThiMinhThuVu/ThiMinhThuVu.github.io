@@ -15,9 +15,9 @@ Building on my previous work in biomedical question answering and evidence-based
 ## Research Interests
 
 <ul class="interest-grid">
-  <li>Biomedical Image Analysis</li>
-  <li>Surgical Scene Understanding</li>
-  <li>Surgical Workflow Recognition</li>
+  <li>Surgical Video Understanding</li>
+  <li>Medical Image Analysis</li>
+  <li>Visual Reasoning</li>
   <li>Trustworthy AI</li>
 </ul>
 
