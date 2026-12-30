@@ -8,7 +8,7 @@ permalink: /
 
 Hi! I’m Thi-Minh-Thu Vu, a Research Assistant at the [VinUni–Illinois Smart Health Center (VISHC)](https://smarthealth.vinuni.edu.vn/), VinUniversity, and a Research Associate at [PASSIO Lab](https://www.passiolab.com/), North Carolina A&T State University, USA.
 
-My research lies at the intersection of **computer vision, natural language processing, and trustworthy multimodal AI**, with a particular focus on surgical video understanding.
+My research lies at the intersection of **computer vision, natural language processing, and trustworthy multimodal AI**, with a particular focus on <strong style="color: #c62828;">surgical video understanding</strong>.
 
 Building on my previous work in biomedical question answering and evidence-based reasoning, I aim to develop AI systems that understand surgical scenes, ground their predictions in visual and temporal evidence, and support reliable clinical decision-making.
 
