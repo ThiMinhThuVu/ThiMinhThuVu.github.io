@@ -6,7 +6,7 @@ permalink: /
 
 ## About
 
-Hi! I’m Thi-Minh-Thu Vu, a research assistant at [VinUni-Illinois Smart Health Center (VISHC)](https://smarthealth.vinuni.edu.vn/).
+Hi! I’m Thi-Minh-Thu Vu, a research assistant at [VinUni-Illinois Smart Health Center (VISHC)](https://smarthealth.vinuni.edu.vn/), VinUniversity, and a research associate at [PASSIO Lab](https://www.passiolab.com/), North Carolina A&T State University, USA.
 
 My earlier work explored question answering, evidence retrieval, scientific document understanding, and biomedical multi-hop reasoning. I am now extending these interests to surgical video understanding: enabling AI systems to interpret surgical scenes, reason over temporal and anatomical context, retrieve supporting visual evidence, and make clinically reliable predictions.
 
@@ -16,8 +16,8 @@ I am particularly interested in systems that answer not only “What does the mo
 
 <ul class="interest-grid">
   <li>Biomedical Image Analysis</li>
-  <li>Scene Graphs &amp; Structured Surgical Knowledge</li>
-  <li>Video Question Answering</li>
+  <li>Surgical Scene Understanding</li>
+  <li>Surgical Workflow Recognition</li>
   <li>Trustworthy AI</li>
 </ul>
 
